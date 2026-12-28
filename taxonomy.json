@@ -1,0 +1,310 @@
+{
+ "_source": "Formats, hook types and layouts follow the common short-form categories used by Sandcastles and Kallaway, descriptions are our own. Topics are a starter set: replace them with yours.",
+ "topic": [
+  {
+   "key": "skills",
+   "name": "Skills & technique",
+   "what": "How to do something better",
+   "rule": "Wins when the viewer could do it themselves afterwards"
+  },
+  {
+   "key": "tools",
+   "name": "Tools & gear",
+   "what": "A product, app or piece of equipment",
+   "rule": "Wins when the video would make no sense without the product"
+  },
+  {
+   "key": "business",
+   "name": "Money & business",
+   "what": "Pricing, clients, sales, running it as a business",
+   "rule": ""
+  },
+  {
+   "key": "mindset",
+   "name": "Mindset & habits",
+   "what": "Motivation, routines, how to think about it",
+   "rule": ""
+  },
+  {
+   "key": "news",
+   "name": "News & trends",
+   "what": "Something that just happened and what it means",
+   "rule": ""
+  },
+  {
+   "key": "own_work",
+   "name": "My own work",
+   "what": "A project, a result, behind the scenes",
+   "rule": ""
+  },
+  {
+   "key": "other",
+   "name": "Something else",
+   "what": "Fits none of the others",
+   "rule": ""
+  }
+ ],
+ "structure": [
+  {
+   "key": "about_me",
+   "name": "About me",
+   "what": "Who I am and how I got here"
+  },
+  {
+   "key": "a_vs_b",
+   "name": "A vs B",
+   "what": "Two options set against each other"
+  },
+  {
+   "key": "breakdown",
+   "name": "Breakdown",
+   "what": "Takes one thing apart and explains it"
+  },
+  {
+   "key": "case_study",
+   "name": "Case study",
+   "what": "One real example, what happened and why"
+  },
+  {
+   "key": "challenge",
+   "name": "Challenge",
+   "what": "I tried X for N days"
+  },
+  {
+   "key": "common_trap",
+   "name": "Common mistake",
+   "what": "The mistake most people make, then the fix"
+  },
+  {
+   "key": "day_in_life",
+   "name": "Day in the life",
+   "what": "A day, shown as it happens"
+  },
+  {
+   "key": "series",
+   "name": "Episodic series",
+   "what": "A recurring show with episodes"
+  },
+  {
+   "key": "heros_journey",
+   "name": "Hero's journey",
+   "what": "A struggle, a turn, a transformation"
+  },
+  {
+   "key": "interview",
+   "name": "Interview clip",
+   "what": "Cut from a longer conversation"
+  },
+  {
+   "key": "levels",
+   "name": "Levels",
+   "what": "Tier by tier, from beginner to advanced"
+  },
+  {
+   "key": "listicle",
+   "name": "Listicle",
+   "what": "N things, counted through"
+  },
+  {
+   "key": "epiphany",
+   "name": "Personal learning",
+   "what": "The moment something clicked"
+  },
+  {
+   "key": "update",
+   "name": "Personal update",
+   "what": "What is new with me"
+  },
+  {
+   "key": "problem_solution",
+   "name": "Problem and solution",
+   "what": "Names the problem, hands over the fix"
+  },
+  {
+   "key": "q_and_a",
+   "name": "Q&A",
+   "what": "A question, answered"
+  },
+  {
+   "key": "ranking",
+   "name": "Ranking",
+   "what": "Things placed in order or tiers"
+  },
+  {
+   "key": "reaction",
+   "name": "Reaction",
+   "what": "Commentary on someone else's thing"
+  },
+  {
+   "key": "scenario",
+   "name": "Scenario",
+   "what": "Imagine you are..., played out"
+  },
+  {
+   "key": "skit",
+   "name": "Skit",
+   "what": "Acted out for a laugh"
+  },
+  {
+   "key": "tutorial",
+   "name": "Tutorial",
+   "what": "Does the thing step by step"
+  },
+  {
+   "key": "yap",
+   "name": "Yap",
+   "what": "Unscripted talking straight to camera"
+  }
+ ],
+ "hookType": [
+  {
+   "key": "authority",
+   "name": "Authority",
+   "what": "Leans on a big name, title or credential"
+  },
+  {
+   "key": "case_study",
+   "name": "Case study",
+   "what": "Opens with a real result or event"
+  },
+  {
+   "key": "comparison",
+   "name": "Comparison",
+   "what": "Sets two things against each other"
+  },
+  {
+   "key": "contrarian",
+   "name": "Contrarian",
+   "what": "Goes against what people believe"
+  },
+  {
+   "key": "list",
+   "name": "List",
+   "what": "Promises a number of things"
+  },
+  {
+   "key": "personal",
+   "name": "Personal experience",
+   "what": "Starts with what I did or went through"
+  },
+  {
+   "key": "problem",
+   "name": "Problem",
+   "what": "Names a pain the viewer has"
+  },
+  {
+   "key": "question",
+   "name": "Question",
+   "what": "Opens with a question"
+  },
+  {
+   "key": "ranking",
+   "name": "Ranking",
+   "what": "Promises an order or rating"
+  },
+  {
+   "key": "scenario",
+   "name": "Scenario",
+   "what": "If you..., imagine..."
+  },
+  {
+   "key": "secret",
+   "name": "Secret reveal",
+   "what": "Shows something most people do not know exists"
+  },
+  {
+   "key": "mistake",
+   "name": "Mistake",
+   "what": "Warns of a trap or error"
+  },
+  {
+   "key": "tutorial",
+   "name": "Tutorial",
+   "what": "Here is how to do X"
+  },
+  {
+   "key": "none",
+   "name": "No spoken hook",
+   "what": "Music, meme or text only"
+  }
+ ],
+ "layout": [
+  {
+   "key": "raw",
+   "name": "You on camera, nothing else",
+   "what": "One face, no cuts to anything else"
+  },
+  {
+   "key": "broll",
+   "name": "You on camera + clips",
+   "what": "Face with cutaways to footage, screenshots or full-screen graphics"
+  },
+  {
+   "key": "split",
+   "name": "Split screen",
+   "what": "Face on one part of the frame, footage or graphic on the other"
+  },
+  {
+   "key": "screen",
+   "name": "Screen recording + face",
+   "what": "Software on screen, face in a corner or in between"
+  },
+  {
+   "key": "text",
+   "name": "Text or graphics, no face",
+   "what": "Words, graphics or a screen carry it, no face visible"
+  },
+  {
+   "key": "vlog",
+   "name": "Out in the world",
+   "what": "Handheld, on location, moving"
+  },
+  {
+   "key": "clip",
+   "name": "Podcast or interview clip",
+   "what": "Two or more people, from a longer recording"
+  },
+  {
+   "key": "cinematic",
+   "name": "Cinematic",
+   "what": "Full-frame produced footage"
+  },
+  {
+   "key": "greenscreen",
+   "name": "You in front of the picture",
+   "what": "Your face in front of a screenshot, article or clip that stays up"
+  }
+ ],
+ "cta": [
+  {
+   "key": "keyword",
+   "name": "Comment a keyword",
+   "what": "Asks people to comment a word to get something"
+  },
+  {
+   "key": "follow",
+   "name": "Follow",
+   "what": "Asks people to follow"
+  },
+  {
+   "key": "save",
+   "name": "Save or share",
+   "what": "Asks people to save or share"
+  },
+  {
+   "key": "question",
+   "name": "Asks for an opinion",
+   "what": "Ends with a question to the viewer"
+  },
+  {
+   "key": "link",
+   "name": "Link",
+   "what": "Sends people to a link, repo or profile"
+  },
+  {
+   "key": "none",
+   "name": "No ask",
+   "what": "Just ends"
+  }
+ ]
+}
